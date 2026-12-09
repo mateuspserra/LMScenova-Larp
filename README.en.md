@@ -180,6 +180,7 @@ Right after the problem, without starting the game again:
 | `LMScenova-Larp.exe` | The launcher |
 | `bin\` | larp (`Scenova-Larp.exe`), vkd3d-proton, DXVK and what they use (FSR, Agility SDK, Visual C++ runtime, replacement shaders) |
 | `cache\` | Shaders already built. Created on the first run; it can grow past 5 GB |
+| `pipelines\` | The list of shaders the game really uses. The launcher adds it to `cache\` so they are compiled first |
 | `data\` | **Your saves** and the game's settings. **Don't delete it** |
 | `logs\` | Logs of the last session and the report zips |
 | `licencas\` | Licenses of the programs in the package |

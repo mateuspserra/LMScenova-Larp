@@ -3,6 +3,20 @@
 What changed in each version, newest first. The launcher shows the new
 version's part right after an update.
 
+== 1.2.0 (2026-12-09) ==
+- Much faster first run: larp used to compile all ~60 thousand pipelines the
+  game creates, and only ~4,600 are used. Now it compiles only the used ones
+  ahead, and the rest when the game asks. In a test with an empty cache and
+  4 threads, it was ready in about 7.5 minutes (it used to take hours).
+- The package ships the list of those pipelines, and the launcher adds it to
+  the cache without removing yours.
+- No more coloured speckle indoors (floors, walls and furniture) on cards
+  without ray tracing (RX 580, RX 570, RX 5700 XT).
+- RX 5700 XT: when AMD's Vulkan driver fails to compile a pipeline, it is
+  skipped and the game goes on instead of closing. If that happens more than
+  4 times in one session, the game closes with a clear message. Not yet
+  tested on a 5700 XT: if it closes, send the report (Report a problem).
+
 == 1.1.0 (2026-12-09) ==
 - Fixed: the game closed about 10 s after opening on newer AMD cards (such as
   the RX 5700 XT) with FSR on. FSR no longer uses the AMD driver extension,

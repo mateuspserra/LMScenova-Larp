@@ -3,6 +3,20 @@
 O que mudou em cada versão, da mais nova para a mais antiga. O lançador mostra
 a parte da versão nova logo depois de uma atualização.
 
+== 1.2.0 (2026-12-09) ==
+- Primeira vez muito mais rápida: antes o larp compilava todas as ~60 mil
+  pipelines que o jogo cria, e só ~4.600 são usadas. Agora compila antes só
+  as usadas, e as outras quando o jogo pedir. Num teste com cache vazio e 4
+  threads, ficou pronto em cerca de 7,5 minutos (antes levava horas).
+- O pacote traz a lista dessas pipelines, e o lançador a põe no cache sem
+  apagar a sua.
+- Fim do chuvisco colorido em interiores (pisos, paredes e móveis) nas placas
+  sem ray tracing (RX 580, RX 570, RX 5700 XT).
+- RX 5700 XT: quando o driver Vulkan da AMD falha ao compilar uma pipeline,
+  ela é pulada e o jogo continua, em vez de fechar. Se isso acontecer mais de
+  4 vezes numa partida, o jogo fecha com uma mensagem clara. Ainda não foi
+  testado numa 5700 XT: se fechar, mande o relato (Relatar problema).
+
 == 1.1.0 (2026-12-09) ==
 - Corrigido: o jogo fechava cerca de 10 s depois de abrir em placas AMD mais
   novas (como a RX 5700 XT) com o FSR ligado. O FSR não usa mais a extensão do
