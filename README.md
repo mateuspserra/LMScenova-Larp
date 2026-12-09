@@ -1,5 +1,7 @@
 # LMScenova - Larp
 
+**Português** · [English](README.en.md)
+
 **Port não oficial do [larp](https://github.com/larpcity/larp) para placas AMD Radeon RX 580 de 8 GB.**
 
 > **Beta de teste.** Espere travadas, fps baixo e erros. Este pacote **não** é uma versão oficial do LarpCity: não peça suporte a eles sobre ele.
@@ -7,6 +9,8 @@
 > **Nenhum arquivo do jogo vem aqui.** Você precisa da sua própria cópia (build 1.0.2.1).
 
 Este repositório guarda só a release pronta para baixar (na aba **Releases**) e esta explicação. O código das mudanças vai dentro do próprio zip, na pasta `codigo`.
+
+O lançador e os textos dentro do pacote estão em português do Brasil.
 
 ---
 
@@ -34,7 +38,7 @@ O **larp** é um programa livre que roda no PC a versão de Xbox Series (build 1
 
 O larp oficial pede uma placa moderna. A RX 580 (arquitetura Polaris, de 2017) não tem vários recursos que ele usa, e por isso o larp oficial recusa essa placa. O **LMScenova - Larp** é um pacote que junta:
 
-- o larp com mudanças para a RX 580;
+- o larp com mudanças para a RX 580, renomeado para `Scenova-Larp.exe`;
 - o **vkd3d-proton 3.2** modificado, que roda os gráficos através do Vulkan;
 - o **DXVK** (só o `dxgi.dll`);
 - um **lançador** (`LMScenova-Larp.exe`) que substitui os scripts `.cmd`/`.ps1`: escolhe a pasta do jogo, abre o jogo com as configurações certas e mostra os erros numa janela.
@@ -151,7 +155,7 @@ Logo depois do problema, sem abrir o jogo de novo:
 | Pasta ou arquivo | O que é |
 |---|---|
 | `LMScenova-Larp.exe` | O lançador |
-| `bin\` | O larp, o vkd3d-proton, o DXVK e o que eles usam (FSR, Agility SDK, runtime do Visual C++, shaders substitutos) |
+| `bin\` | O larp (`Scenova-Larp.exe`), o vkd3d-proton, o DXVK e o que eles usam (FSR, Agility SDK, runtime do Visual C++, shaders substitutos) |
 | `cache\` | Shaders já montados. É criada na primeira vez e pode passar de 5 GB |
 | `data\` | **Seus jogos salvos** e as opções do jogo. **Não apague** |
 | `logs\` | Logs do último jogo e os zips de relato |
@@ -170,6 +174,7 @@ Jogo (Xbox Series)
    │  comandos gráficos do Xbox (D3D12 do console)
    ▼
 larp            traduz o executável, o sistema e os shaders do Xbox para o PC
+(Scenova-Larp.exe)
    │  D3D12 do PC
    ▼
 vkd3d-proton    converte D3D12 em Vulkan (d3d12.dll + d3d12core.dll em bin\)
@@ -195,10 +200,10 @@ O vkd3d-proton 3.2 espera extensões que o driver da RX 580 não tem (`VK_KHR_ma
 
 ### O que o lançador faz quando você clica em Jogar
 
-1. Confere se `bin\larp.exe` existe e se o jogo ainda está na pasta escolhida.
+1. Confere se `bin\Scenova-Larp.exe` existe e se o jogo ainda está na pasta escolhida.
 2. Na primeira vez, cria o `data\7952987A\settings.ini` com as opções leves.
 3. Monta o ambiente do larp para a RX 580: pastas de cache e de dados, fps, FSR, *shader model* 6.6, os limites acima e os logs em `logs\`. Variáveis `LARP_*`, `VKD3D_*` e `DXVK_*` que já existam no seu PC são ignoradas, para não atrapalhar.
-4. Abre `bin\larp.exe run "<pasta do jogo>\game_scarlett_master.exe" --execute --console series-s -- -skipToIIS` (ou `series-x`), sem janela de console, com a saída indo para `logs\play.log`.
+4. Abre `bin\Scenova-Larp.exe run "<pasta do jogo>\game_scarlett_master.exe" --execute --console series-s -- -skipToIIS` (ou `series-x`), sem janela de console, com a saída indo para `logs\play.log`.
 5. Fica minimizado esperando o jogo fechar. Depois lê o log e mostra o resultado: tudo certo, a placa travou (*device removed*) ou outro erro.
 
 O lançador não muda nada no Windows, não instala nada e não mexe na pasta do jogo.
@@ -224,7 +229,7 @@ Não, se você copiar a pasta `data\` para a nova. A pasta `cache\` também pode
 
 | Parte | Licença | Código |
 |---|---|---|
-| larp, com as mudanças para a RX 580 | GPL-3.0-or-later | [larpcity/larp](https://github.com/larpcity/larp), commit `1c9c236d` + `codigo\larp-rx580.patch` |
+| larp, com as mudanças para a RX 580 (`Scenova-Larp.exe`) | GPL-3.0-or-later | [larpcity/larp](https://github.com/larpcity/larp), commit `1c9c236d` + `codigo\larp-rx580.patch` |
 | vkd3d-proton 3.2, modificado | LGPL-2.1-or-later | [HansKristian-Work/vkd3d-proton](https://github.com/HansKristian-Work/vkd3d-proton), tag `v3.2` + `codigo\vkd3d-proton-rx580.patch` |
 | DXVK 2.6.2 (`dxgi.dll`) | zlib | [doitsujin/dxvk](https://github.com/doitsujin/dxvk), sem mudanças |
 | AMD FidelityFX SDK (pasta `fsr`) | MIT | |
