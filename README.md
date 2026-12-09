@@ -124,13 +124,16 @@ Teclado e mouse funcionam direto. Para mudar as teclas, copie `controls.example.
 
 ## Opções e gráficos
 
-Na primeira vez que você joga, o lançador cria opções gráficas leves para a RX 580 (o arquivo `data\7952987A\settings.ini`):
+Na primeira vez que você joga, o lançador cria o preset gráfico leve com que a RX 580 foi testada (o arquivo `data\7952987A\settings.ini`):
 
 - FSR em modo desempenho;
 - nitidez do FSR **desligada**;
 - texturas dois níveis abaixo (sem isso a memória da placa enche e as texturas somem);
 - sem desfoque de movimento e sem geração de quadros;
-- menos objetos detalhados ao longe (menos desenhos por quadro).
+- sombras, luz, reflexos, água, árvores, cabelo, partículas, volumétricos e ray tracing **no mínimo**;
+- menos detalhe ao longe (`object_detail_distance 0.5`), menos grama (`grass_lod 0.25`) e sem objetos muito pequenos (`small_cull_threshold 4`): menos desenhos por quadro.
+
+A resolução fica a do jogo, e os quadros por segundo vêm do lançador.
 
 Mude o que quiser no **F10**. O botão **Voltar às opções leves da RX 580**, na página Opções, volta a esse ponto.
 

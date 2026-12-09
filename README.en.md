@@ -124,13 +124,16 @@ Keyboard and mouse work out of the box. To change the keys, copy `controls.examp
 
 ## Options and graphics
 
-The first time you play, the launcher creates light graphics settings for the RX 580 (the file `data\7952987A\settings.ini`):
+The first time you play, the launcher creates the light graphics preset the RX 580 was tested with (the file `data\7952987A\settings.ini`):
 
 - FSR in performance mode;
 - FSR sharpening **off**;
 - textures two levels down (without this the card's memory fills up and textures disappear);
 - no motion blur and no frame generation;
-- fewer detailed objects in the distance (fewer draws per frame).
+- shadows, lighting, reflections, water, trees, hair, particles, volumetrics and ray tracing at **minimum**;
+- less detail in the distance (`object_detail_distance 0.5`), less grass (`grass_lod 0.25`) and no tiny objects (`small_cull_threshold 4`): fewer draws per frame.
+
+The resolution stays the game's own, and the frame rate comes from the launcher.
 
 Change whatever you like in **F10**. The **Voltar às opções leves da RX 580** button, on the Options page, goes back to this point.
 
