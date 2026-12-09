@@ -23,6 +23,7 @@ O lançador e os textos dentro do pacote estão em português do Brasil.
 - [A primeira vez é lenta](#a-primeira-vez-é-lenta)
 - [Teclas](#teclas)
 - [Opções e gráficos](#opções-e-gráficos)
+- [Atualizações](#atualizações)
 - [Problemas conhecidos](#problemas-conhecidos)
 - [Como relatar um problema](#como-relatar-um-problema)
 - [As pastas do pacote](#as-pastas-do-pacote)
@@ -136,6 +137,17 @@ Na primeira vez que você joga, o lançador cria o preset gráfico leve com que 
 A resolução fica a do jogo, e os quadros por segundo vêm do lançador.
 
 Mude o que quiser no **F10**. O botão **Voltar às opções leves da RX 580**, na página Opções, volta a esse ponto.
+
+## Atualizações
+
+Quando houver uma versão nova, o lançador mostra **"Nova versão disponível"** com o botão **Atualizar agora**.
+
+- Ele baixa a versão nova da aba **Releases** deste repositório, confere o arquivo (SHA-256) e troca o que mudou.
+- Ele guarda uma cópia de cada arquivo trocado até terminar. Se algo falhar, a versão atual continua como estava.
+- Os seus **jogos salvos** (`data`), o **cache**, os **logs** e as **suas opções** continuam.
+- Feche o jogo antes de atualizar.
+
+Para saber se há versão nova, o lançador consulta o GitHub ao abrir. Ele **não envia nenhum dado seu**. Sem internet, ele só não avisa, e o **Jogar** funciona normalmente.
 
 ## Problemas conhecidos
 

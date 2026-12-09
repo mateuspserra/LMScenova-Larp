@@ -23,6 +23,7 @@ The launcher and the in-package text files are in Brazilian Portuguese.
 - [The first run is slow](#the-first-run-is-slow)
 - [Keys](#keys)
 - [Options and graphics](#options-and-graphics)
+- [Updates](#updates)
 - [Known issues](#known-issues)
 - [Reporting a problem](#reporting-a-problem)
 - [Package folders](#package-folders)
@@ -136,6 +137,17 @@ The first time you play, the launcher creates the light graphics preset the RX 5
 The resolution stays the game's own, and the frame rate comes from the launcher.
 
 Change whatever you like in **F10**. The **Voltar às opções leves da RX 580** button, on the Options page, goes back to this point.
+
+## Updates
+
+When a new version is out, the launcher shows **"Nova versão disponível"** (new version available) with an **Atualizar agora** (update now) button.
+
+- It downloads the new version from this repository's **Releases** tab, checks the file (SHA-256) and swaps in what changed.
+- It keeps a copy of every replaced file until it finishes. If anything fails, the current version stays as it was.
+- Your **saves** (`data`), the **cache**, the **logs** and **your options** stay.
+- Close the game before updating.
+
+To find out whether there's a new version, the launcher asks GitHub when it opens. It **sends none of your data**. Without internet it simply doesn't tell you, and **Jogar** works as usual.
 
 ## Known issues
 
