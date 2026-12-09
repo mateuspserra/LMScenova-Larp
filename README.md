@@ -151,10 +151,15 @@ Quando houver uma versão nova, o lançador mostra **"Nova versão disponível"*
 
 Para saber se há versão nova, o lançador consulta o GitHub ao abrir. Ele **não envia nenhum dado seu**. Sem internet, ele só não avisa, e o **Jogar** funciona normalmente.
 
+## Novidades
+
+O que mudou em cada versão está em [NOVIDADES.txt](NOVIDADES.txt) (e em inglês, [CHANGELOG.txt](CHANGELOG.txt)). O lançador mostra a parte da versão nova logo depois de atualizar.
+
 ## Problemas conhecidos
 
-- **Desempenho:** roda a uns **9 a 18 fps**, conforme o lugar. Lugares com muitos objetos são os mais pesados.
-- **A placa pode parar:** por volta dos **13 minutos** de jogo, a placa às vezes trava (*device removed*) e o jogo fecha. O jogo salvo continua lá: abra de novo pelo lançador.
+- **Desempenho:** roda a uns **9 a 18 fps**, conforme o lugar (**10 a 11** na cidade). Lugares com muitos objetos são os mais pesados.
+- **A placa pode parar:** entre **6 e 13 minutos** de jogo, com a memória de vídeo quase cheia, a placa às vezes trava (*device removed*) e o jogo fecha. A causa ainda está em investigação. O jogo salvo continua lá: abra de novo pelo lançador.
+- **Branco no começo:** em 1920x1080, a imagem fica branca por 1 a 2 minutos depois de entrar no mundo e depois volta sozinha.
 - **Tela branca:** deixe a nitidez do FSR (`upscaler_sharpening`) **desligada**. Num teste ela deixou a tela toda branca.
 - **Iluminação:** a placa não tem ray tracing, então a luz indireta é uma aproximação. Alguns lugares podem ficar mais escuros ou mais claros que no console.
 - **Só foi testado numa RX 580 de 8 GB.** Outras placas Polaris (RX 470, 480, 570, 590) podem funcionar ou não. Placas de 4 GB provavelmente não têm memória suficiente.

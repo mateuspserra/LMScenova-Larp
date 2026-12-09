@@ -151,10 +151,15 @@ When a new version is out, the launcher shows **"Nova versão disponível"** (ne
 
 To find out whether there's a new version, the launcher asks GitHub when it opens. It **sends none of your data**. Without internet it simply doesn't tell you, and **Jogar** works as usual.
 
+## Changelog
+
+What changed in each version is in [CHANGELOG.txt](CHANGELOG.txt) (Portuguese: [NOVIDADES.txt](NOVIDADES.txt)). The launcher shows the new version's part right after an update.
+
 ## Known issues
 
-- **Performance:** runs at about **9 to 18 fps**, depending on the place. Places with many objects are the heaviest.
-- **The card may hang:** at around **13 minutes** of play, the card sometimes hangs (*device removed*) and the game closes. Your save is still there: open it again from the launcher.
+- **Performance:** runs at about **9 to 18 fps**, depending on the place (**10 to 11** in the city). Places with many objects are the heaviest.
+- **The card may hang:** between **6 and 13 minutes** of play, with video memory nearly full, the card sometimes hangs (*device removed*) and the game closes. The cause is still being investigated. Your save is still there: open it again from the launcher.
+- **White at the start:** at 1920x1080 the picture turns white for 1 to 2 minutes after entering the world, then comes back by itself.
 - **White screen:** keep FSR sharpening (`upscaler_sharpening`) **off**. In one test it turned the whole screen white.
 - **Lighting:** the card has no ray tracing, so indirect light is an approximation. Some places may look darker or brighter than on the console.
 - **Only tested on an RX 580 8 GB.** Other Polaris cards (RX 470, 480, 570, 590) may or may not work. 4 GB cards probably don't have enough memory.

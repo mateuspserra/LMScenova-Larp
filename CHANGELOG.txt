@@ -1,0 +1,27 @@
+﻿LMSCENOVA - LARP CHANGELOG
+==========================
+What changed in each version, newest first. The launcher shows the new
+version's part right after an update.
+
+== beta1.2 (2026-12-09) ==
+- Bridge to version 1.0.0: the next version will be called 1.0.0 (then 1.0.1,
+  1.1.0...), and this launcher already understands that format to update.
+- Changelog: after an update, the launcher shows what changed. The new-version
+  notice has a "See what changed" link, and the Licenses page opens the
+  changelog.
+- Known issues updated: the card may stop between 6 and 13 minutes into the
+  game, and at 1920x1080 the picture turns white for 1 to 2 minutes at first.
+- The game core, vkd3d-proton and the graphics preset are the same as beta 1.1.
+
+== beta1.1 (2026-12-09) ==
+- The launcher is now in English too. It follows your Windows language, and
+  the PT / EN switch at the top of the window changes it at once.
+- English README.txt in the package.
+- The game core, vkd3d-proton and the graphics preset are the same as beta 1.
+
+== beta1 (2026-12-09) ==
+- First public beta.
+- New launcher (LMScenova-Larp.exe) instead of the .cmd and .ps1 scripts.
+- Light graphics preset tested on the RX 580, created the first time the game opens.
+- Fix for the colour specks and the white screen at the start.
+- Updates from the launcher itself.
