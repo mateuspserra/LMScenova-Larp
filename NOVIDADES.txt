@@ -3,6 +3,20 @@
 O que mudou em cada versão, da mais nova para a mais antiga. O lançador mostra
 a parte da versão nova logo depois de uma atualização.
 
+== 1.1.0 (2026-12-09) ==
+- Corrigido: o jogo fechava cerca de 10 s depois de abrir em placas AMD mais
+  novas (como a RX 5700 XT) com o FSR ligado. O FSR não usa mais a extensão do
+  driver AMD, que quebrava na tradução para Vulkan. Ainda não foi testado numa
+  5700 XT: se ainda fechar, troque upscaler = fsr por upscaler = off em
+  data\7952987A\settings.ini.
+- Gráficos: menos manchas coloridas (vermelhas, verdes e rosas) na iluminação,
+  principalmente em áreas externas. Ainda aparece chuvisco no piso em alguns
+  interiores; estamos investigando.
+- Desempenho e estabilidade: a montagem da geometria foi reorganizada (lotes
+  maiores, memória de blocos ajustada), com menos risco de a placa travar.
+- O nome do jogo aparece na barra da janela com o fps.
+- Não ligue "Tinted see-through shadows" no menu F10: o jogo fecha.
+
 == 1.0.0 (2026-12-09) ==
 - Fim do beta: as versões passam a se chamar 1.0.0, 1.0.1, 1.1.0...
 - Botão para procurar atualização ao lado da versão, no alto da janela.

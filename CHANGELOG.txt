@@ -3,6 +3,20 @@
 What changed in each version, newest first. The launcher shows the new
 version's part right after an update.
 
+== 1.1.0 (2026-12-09) ==
+- Fixed: the game closed about 10 s after opening on newer AMD cards (such as
+  the RX 5700 XT) with FSR on. FSR no longer uses the AMD driver extension,
+  which broke under the translation to Vulkan. Not yet tested on a 5700 XT: if
+  it still closes, change upscaler = fsr to upscaler = off in
+  data\7952987A\settings.ini.
+- Graphics: fewer colour specks (red, green and pink) in the lighting, mostly
+  outdoors. Some interiors still show speckle on the floor; we're looking
+  into it.
+- Performance and stability: geometry assembly was reorganised (bigger
+  batches, tuned block memory), with less risk of the card hanging.
+- The game's name shows in the window title with the fps.
+- Don't turn on "Tinted see-through shadows" in the F10 menu: the game crashes.
+
 == 1.0.0 (2026-12-09) ==
 - No longer a beta: versions are now called 1.0.0, 1.0.1, 1.1.0...
 - A button next to the version, at the top of the window, checks for updates.
