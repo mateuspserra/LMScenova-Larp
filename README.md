@@ -74,6 +74,8 @@ Para desinstalar, apague a pasta. Antes, guarde a pasta `data` se quiser manter 
 
 O lançador tem quatro páginas no menu da esquerda.
 
+Ele fala **português e inglês**: segue o idioma do Windows (ou o formato regional, se for português) e o botão **PT / EN**, no alto da janela, troca na hora.
+
 ### Jogar
 
 - **Status:** "Pronto para jogar", "Jogo aberto" ou o que falta (por exemplo, escolher a pasta do jogo).

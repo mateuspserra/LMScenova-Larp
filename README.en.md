@@ -74,6 +74,8 @@ To uninstall, delete the folder. Keep the `data` folder first if you want to kee
 
 The launcher has four pages in the left menu.
 
+It speaks **English and Portuguese**: it follows your Windows language (Portuguese if Windows or its regional format is Portuguese) and the **PT / EN** switch at the top of the window changes it at once. Below, the Portuguese names come with the English ones in brackets.
+
 ### Jogar (Play)
 
 - **Status:** "Pronto para jogar" (ready), "Jogo aberto" (game running) or what's missing (for example, choosing the game folder).
