@@ -3,6 +3,12 @@
 O que mudou em cada versão, da mais nova para a mais antiga. O lançador mostra
 a parte da versão nova logo depois de uma atualização.
 
+== 1.0.0 (2026-12-09) ==
+- Fim do beta: as versões passam a se chamar 1.0.0, 1.0.1, 1.1.0...
+- Botão para procurar atualização ao lado da versão, no alto da janela.
+- Aviso "✓ versão mais recente" quando não há versão nova.
+- O jogo, o vkd3d-proton e o preset gráfico são os mesmos da beta 1.2.
+
 == beta1.2 (2026-12-09) ==
 - Ponte para a versão 1.0.0: a próxima versão passa a se chamar 1.0.0 (depois
   1.0.1, 1.1.0...), e este lançador já reconhece esse formato para atualizar.

@@ -4,7 +4,7 @@
 
 **Port não oficial do [larp](https://github.com/larpcity/larp) para placas AMD Radeon RX 580 de 8 GB.**
 
-> **Beta de teste.** Espere travadas, fps baixo e erros. Este pacote **não** é uma versão oficial do LarpCity: não peça suporte a eles sobre ele.
+> **Versão experimental.** Espere travadas, fps baixo e erros. Este pacote **não** é uma versão oficial do LarpCity: não peça suporte a eles sobre ele.
 >
 > **Nenhum arquivo do jogo vem aqui.** Você precisa da sua própria cópia (build 1.0.2.1).
 
@@ -169,7 +169,7 @@ O que mudou em cada versão está em [NOVIDADES.txt](NOVIDADES.txt) (e em inglê
 Logo depois do problema, sem abrir o jogo de novo:
 
 1. No lançador, vá em **Relatar problema** e clique em **Juntar os logs**. O zip sai na pasta `logs`, **sem o seu nome de usuário do Windows**.
-2. Mande o zip para quem te passou este beta.
+2. Mande o zip para quem te passou o LMScenova - Larp, ou abra uma [issue](../../issues) aqui.
 3. Diga a sua placa de vídeo, a versão do driver, o processador e o que aconteceu (e depois de quanto tempo de jogo).
 
 ## As pastas do pacote

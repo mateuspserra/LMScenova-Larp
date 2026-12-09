@@ -4,7 +4,7 @@
 
 **Unofficial port of [larp](https://github.com/larpcity/larp) for AMD Radeon RX 580 8 GB graphics cards.**
 
-> **Test beta.** Expect stutters, low fps and errors. This package is **not** an official LarpCity release: please don't ask them for support with it.
+> **Experimental version.** Expect stutters, low fps and errors. This package is **not** an official LarpCity release: please don't ask them for support with it.
 >
 > **No game files are included.** You need your own copy (build 1.0.2.1).
 
@@ -169,7 +169,7 @@ What changed in each version is in [CHANGELOG.txt](CHANGELOG.txt) (Portuguese: [
 Right after the problem, without starting the game again:
 
 1. In the launcher, go to **Relatar problema** and click **Juntar os logs**. The zip lands in the `logs` folder, **without your Windows user name**.
-2. Send the zip to whoever gave you this beta.
+2. Send the zip to whoever gave you LMScenova - Larp, or open an [issue](../../issues) here.
 3. Say your graphics card, driver version, processor and what happened (and after how long in game).
 
 ## Package folders

@@ -3,6 +3,12 @@
 What changed in each version, newest first. The launcher shows the new
 version's part right after an update.
 
+== 1.0.0 (2026-12-09) ==
+- No longer a beta: versions are now called 1.0.0, 1.0.1, 1.1.0...
+- A button next to the version, at the top of the window, checks for updates.
+- "✓ up to date" shows when there is no newer version.
+- The game core, vkd3d-proton and the graphics preset are the same as beta 1.2.
+
 == beta1.2 (2026-12-09) ==
 - Bridge to version 1.0.0: the next version will be called 1.0.0 (then 1.0.1,
   1.1.0...), and this launcher already understands that format to update.
