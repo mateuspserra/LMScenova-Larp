@@ -7,8 +7,8 @@ a parte da versão nova logo depois de uma atualização.
 - Ponte para a versão 1.0.0: a próxima versão passa a se chamar 1.0.0 (depois
   1.0.1, 1.1.0...), e este lançador já reconhece esse formato para atualizar.
 - Log de atualização: depois de atualizar, o lançador mostra o que mudou. O
-  aviso de versão nova tem o link "Ver o que mudou", e a página Licenças abre
-  as novidades.
+  aviso de versão nova tem o link "Ver o que mudou", e o botão "Abrir as
+  novidades" (página Licenças) abre as versões no GitHub.
 - Problemas conhecidos atualizados: a placa pode parar entre 6 e 13 minutos de
   jogo, e em 1920x1080 a imagem fica branca por 1 a 2 minutos no começo.
 - O jogo, o vkd3d-proton e o preset gráfico são os mesmos da beta 1.1.

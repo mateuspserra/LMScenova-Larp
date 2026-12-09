@@ -7,8 +7,8 @@ version's part right after an update.
 - Bridge to version 1.0.0: the next version will be called 1.0.0 (then 1.0.1,
   1.1.0...), and this launcher already understands that format to update.
 - Changelog: after an update, the launcher shows what changed. The new-version
-  notice has a "See what changed" link, and the Licenses page opens the
-  changelog.
+  notice has a "See what changed" link, and the "Open the changelog" button
+  (Licenses page) opens the releases on GitHub.
 - Known issues updated: the card may stop between 6 and 13 minutes into the
   game, and at 1920x1080 the picture turns white for 1 to 2 minutes at first.
 - The game core, vkd3d-proton and the graphics preset are the same as beta 1.1.
